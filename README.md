@@ -33,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Gargi7007/Leetcode/tree/master/1201-ugly-number-iii) |
+## Array
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Gargi7007/Leetcode/tree/master/0136-single-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Gargi7007/Leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
