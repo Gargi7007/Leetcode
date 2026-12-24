@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Gargi7007/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [1201-ugly-number-iii](https://github.com/Gargi7007/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Gargi7007/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/Gargi7007/Leetcode/tree/master/0136-single-number) |
 | [1920-build-array-from-permutation](https://github.com/Gargi7007/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Gargi7007/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
